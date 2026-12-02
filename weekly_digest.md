@@ -1,4 +1,4 @@
-# NFL Weekly Digest — updated 2026-11-28 19:11 UTC
+# NFL Weekly Digest — updated 2026-12-02 09:33 UTC
 
 ## Pressure Tendencies (proxy for blitz aggression)
 
