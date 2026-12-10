@@ -1,4 +1,4 @@
-# NFL Weekly Digest — updated 2026-12-08 22:41 UTC
+# NFL Weekly Digest — updated 2026-12-10 01:49 UTC
 
 ## Pressure Tendencies (proxy for blitz aggression)
 
@@ -803,9 +803,3 @@
 
 ## Adverse Media Scan
 
-**Tyreek Hill**
-- Tyreek Hill Next Team Prediction Market : Bills vs . Chiefs Battle Heating Up on Kalshi (https://www.si.com/prediction-markets/tyreek-hill-next-team-prediction-market-bills-vs-chiefs-battle-heating-up-on-kalshi-01m7tasn18x6)
-- Cops Holding Contest To See Who Can Pull Over The Most Black People Surely The Result Of A Bunch Of Bad Apples (https://www.jalopnik.com/2287808/cops-holding-contest-who-can-pull-over-most-black-people/)
-- Tyreek Hill continues to look like an obvious fit for Chiefs reunion (https://arrowheadaddict.com/tyreek-hill-continues-to-look-like-an-obvious-fit-for-chiefs-reunion)
-- Is Tyreek Hill Headed to the Patriots ?  (https://dose.ca/2026/10/01/is-tyreek-hill-headed-to-the-patriots/)
-- Tyreek Hill Hints At Cold Weather Move In Cryptic Tweet (https://cnynews.com/ixp/10/p/tyreek-hill-cold-weather/)
